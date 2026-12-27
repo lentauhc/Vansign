@@ -37,11 +37,39 @@
         <h2>Лента и личные сообщения</h2>
         <p>Пишите посты, делитесь фотографиями и обсуждайте их с друзьями в личном чате.</p>
         <div class="actions">
-          <a class="button" href="https://vansign.reliablebear256.chatgpt.site/" rel="noreferrer">Открыть в браузере<svg aria-hidden="true"><use href="#arr"/></svg></a>
+          <a class="button windows" href="https://github.com/lentauhc/Vansign/releases/download/v0.3.0/Vansign.exe" rel="noreferrer"><svg aria-hidden="true"><use href="#win"/></svg>Скачать для Windows</a>
+          <a class="text-link" href="https://vansign.reliablebear256.chatgpt.site/" rel="noreferrer">Открыть в браузере<svg aria-hidden="true"><use href="#arr"/></svg></a>
         </div>
+        <div class="download-info">Windows x64 <span>·</span> 7,1 МБ <span>·</span> <a href="https://github.com/lentauhc/Vansign/releases/tag/v0.3.0" rel="noreferrer">Версия 0.3.0</a></div>
         <div class="note"><svg aria-hidden="true"><use href="#lock"/></svg>Регистрация по приглашению</div>
       </div>
       <div class="art" aria-hidden="true"><img src="mark.png" alt="" width="440" height="440"></div>
+    </section>
+    <section class="wrap demo" aria-labelledby="peek" id="demo">
+      <h2 id="peek">Внутри Vansign</h2>
+      <fieldset>
+        <legend>Экраны приложения</legend>
+        <input type="radio" name="screen" id="stream" checked>
+        <input type="radio" name="screen" id="dialogs">
+        <input type="radio" name="screen" id="themes">
+        <div class="switch">
+          <label for="stream">Лента</label>
+          <label for="dialogs">Сообщения</label>
+          <label for="themes">Оформление</label>
+        </div>
+        <figure class="stream">
+          <a href="feed.png" target="_blank" rel="noopener" aria-label="Увеличить снимок ленты"><img src="feed.png" width="1260" height="825" loading="lazy" alt="Лента Vansign с постом, закладками и списком тем"></a>
+          <figcaption>Следите за темами, читайте друзей и сохраняйте посты в личные закладки.</figcaption>
+        </figure>
+        <figure class="dialogs">
+          <a href="chat.png" target="_blank" rel="noopener" aria-label="Увеличить снимок чата"><img src="chat.png" width="1260" height="825" loading="lazy" alt="Пример разговора в личных сообщениях"></a>
+          <figcaption>Перейдите к разговору из поста. Две галочки покажут, что собеседник прочитал сообщение.</figcaption>
+        </figure>
+        <figure class="themes">
+          <a href="appearance.png" target="_blank" rel="noopener" aria-label="Увеличить снимок настроек оформления"><img src="appearance.png" width="1260" height="825" loading="lazy" alt="Выбор темы, оттенка и цвета акцента в настройках"></a>
+          <figcaption>Выберите VantaBlack, графит или светлый фон. Цвет акцента можно задать по HEX.</figcaption>
+        </figure>
+      </fieldset>
     </section>
     <section class="wrap faq" id="faq">
       <h2>Как начать</h2>
@@ -49,6 +77,10 @@
         <details open>
           <summary>Где взять код приглашения?</summary>
           <p>Код передаёт владелец Vansign. На странице входа выберите «Зарегистрироваться», укажите имя, логин и пароль и вставьте код. Если вы уже создали аккаунт, достаточно логина и пароля.</p>
+        </details>
+        <details>
+          <summary>Как запустить на Windows?</summary>
+          <p>Откройте Vansign.exe на Windows 10 или 11 x64. Программа работает без установки и использует Microsoft Edge WebView2. Это ранняя версия без цифровой подписи издателя. Контрольные суммы, архив с инструкцией и лицензии доступны на <a href="https://github.com/lentauhc/Vansign/releases/tag/v0.3.0" rel="noreferrer">странице выпуска</a>.</p>
         </details>
         <details>
           <summary>Как найти друга и написать ему?</summary>
@@ -65,6 +97,6 @@
       </div>
     </section>
   </main>
-  <footer class="wrap"><span>Vansign</span><a href="#top">Наверх ↑</a></footer>
+  <footer class="wrap"><span>Vansign</span><a href="https://github.com/lentauhc/Vansign/releases" rel="noreferrer">Все версии</a><a href="#top">Наверх ↑</a></footer>
 </body>
 </html>
