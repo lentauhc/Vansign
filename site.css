@@ -103,3 +103,27 @@ footer a{padding:5px 0}
 @media(max-width:760px){nav{gap:12px}#language{font-size:13px}} 
 @media(max-width:390px){nav{gap:7px}.logo img{width:27px;height:27px}.logo{font-size:19px}nav .text-link{padding:8px 10px}}
 @media(max-width:340px){nav .text-link svg{display:none}.wrap{width:93%}}
+
+
+.actions{gap:11px}
+.actions .button{min-width:168px;height:54px;gap:9px;padding-inline:19px}
+.actions .android{background:#19191d;border:1px solid #ffffff36;color:#f8f8fa}
+.actions .android:hover{background:#29292e;border-color:#ffffff75}
+.actions .text-link{margin-left:13px;display:inline-flex}
+.actions .button:active{transform:scale(.98)}
+@media(max-width:1060px){
+ .actions{max-width:420px}
+ .actions .text-link{margin:7px 0 0;width:100%}
+}
+@media(max-width:750px){
+ .copy{width:100%}
+ .actions{margin-inline:auto;max-width:400px;gap:9px}
+ .actions .button{width:calc(50% - 5px);min-width:0;height:50px;gap:6px;font-size:15px;padding-inline:9px}
+ .actions .button svg{width:17px;height:17px}
+ .actions .text-link{justify-content:center}
+ .download-info{flex-wrap:wrap}
+}
+@media(max-width:363px){
+ .actions .button{font-size:14px;letter-spacing:-.05em;gap:5px}
+ .actions .button svg{width:15px;height:15px}
+}

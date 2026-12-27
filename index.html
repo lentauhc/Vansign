@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#050506">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Share posts, voice notes and files in Vansign for Windows and the web. Sign up with your email, no invite needed.">
+  <meta name="description" content="Share posts, voice notes and files in Vansign for Windows, Android and the web. Sign up with your email, no invite needed.">
   <meta property="og:title" content="Vansign — Posts and private messages">
   <meta property="og:description" content="Share a post, record a voice note or message your friends.">
   <meta property="og:type" content="website">
@@ -21,6 +21,7 @@
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol viewBox="0 0 24 24" id="arr"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol viewBox="0 0 24 24" id="phone"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="5.5" y="1.8" width="13" height="20.4" rx="3.2"/><path d="M10.5 18.6h3"/></g></symbol>
     <symbol viewBox="0 0 24 24" id="win"><path d="M1.6 1.6h9.6v9.6H1.6zm11.2 0h9.6v9.6h-9.6zm0 11.2h9.6v9.6h-9.6zm-11.2 0h9.6v9.6H1.6z" fill="currentColor"/></symbol>
     <symbol viewBox="0 0 24 24" id="lock"><g stroke="currentColor" stroke-width="1.8" fill="none"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 14v3"/></g></symbol>
   </svg>
@@ -37,12 +38,13 @@
       <div class="copy">
         <h1>Vansign</h1>
         <h2 data-ru="Лента и личные сообщения">A feed and a private inbox</h2>
-        <p data-ru="Публикуйте посты, записывайте голосовые и отправляйте друзьям фото, видео и файлы.">Share a post, record a voice note, or send your friends photos, videos and files.</p>
+        <p data-ru="Читайте посты друзей, отвечайте кружками и делитесь файлами с компьютера или телефона.">Follow friends, reply with a video note and share files from your desktop or your phone.</p>
         <div class="actions">
-          <a class="button windows" href="https://github.com/lentauhc/Vansign/releases/download/v0.7.0/Vansign.exe" rel="noreferrer"><svg aria-hidden="true"><use href="#win"/></svg><span data-ru="Скачать для Windows">Download for Windows</span></a>
+          <a class="button windows" href="https://github.com/lentauhc/Vansign/releases/download/v0.8.0/Vansign.exe" rel="noreferrer"><svg aria-hidden="true"><use href="#win"/></svg><span data-ru="Windows · EXE">Windows · EXE</span></a>
+          <a class="button android" href="https://github.com/lentauhc/Vansign/releases/download/v0.8.0/Vansign.apk" rel="noreferrer"><svg aria-hidden="true"><use href="#phone"/></svg><span>Android · APK</span></a>
           <a class="text-link" href="https://vansign.pages.dev/" rel="noreferrer"><span data-ru="Открыть в браузере">Open in browser</span><svg aria-hidden="true"><use href="#arr"/></svg></a>
         </div>
-        <div class="download-info">Windows x64 <span>·</span> <span data-ru="7,3 МБ">7.3 MB</span> <span>·</span> <a href="https://github.com/lentauhc/Vansign/releases/tag/v0.7.0" rel="noreferrer" data-ru="Версия 0.7.0">Version 0.7.0</a></div>
+        <div class="download-info">Windows x64 <span>·</span> Android 8+ <span>·</span> <a href="https://github.com/lentauhc/Vansign/releases/tag/v0.8.0" rel="noreferrer" data-ru="Версия 0.8.0">Version 0.8.0</a></div>
         <div class="note"><svg aria-hidden="true"><use href="#lock"/></svg><span data-ru="Регистрация по почте без приглашений">Sign up with email. No invite needed.</span></div>
       </div>
       <div class="art" aria-hidden="true"><img src="mark.png" alt="" width="440" height="440"></div>
@@ -85,12 +87,17 @@
           <p data-ru="Введите подтверждённую почту или логин и свой пароль. Если вы создавали аккаунт до появления подтверждения почты, используйте логин и пароль. Восстановление пароля пока недоступно.">Enter your verified email or username and your password. If you joined before email verification, use your username. Password recovery is not available yet.</p>
         </details>
         <details>
-          <summary data-ru="Как обновить приложение для Windows?">How do I update on Windows?</summary>
-          <p><span data-ru="Закройте старую версию и скачайте EXE 0.7.0. Дальше Vansign проверяет выпуски на GitHub. Для установки нажмите «Обновить». Перед запуском приложение проверит подпись обновления. Понадобится Microsoft Edge WebView2. У EXE пока нет подписи издателя Windows.">Close the old version and download the 0.7.0 EXE. For future versions, Vansign checks GitHub and shows an Update button. It verifies the update signature before restarting. The app requires Microsoft Edge WebView2. The EXE does not yet have a Windows publisher certificate.</span> <a href="https://github.com/lentauhc/Vansign/releases/tag/v0.7.0" rel="noreferrer" data-ru="Файлы выпуска и контрольные суммы">Release files and checksums</a></p>
+          <summary data-ru="Как установить и обновить приложение?">How do I install and update Vansign?</summary>
+          <p data-ru="На компьютере с Windows x64 откройте EXE. Понадобится Microsoft Edge WebView2. У файла пока нет сертификата издателя Windows. Для телефона с Android 8 или новее скачайте APK и подтвердите установку.">Open the EXE on Windows x64 with Microsoft Edge WebView2 installed. The EXE has no Windows publisher certificate yet. On Android 8 or later, download the APK and confirm installation.</p>
+          <p><span data-ru="Обе версии проверяют выпуски на GitHub. Нажмите «Обновить», чтобы скачать новую версию. Vansign проверит подпись. На Android подтвердите установку в системном окне.">Both apps check GitHub for new releases. Select Update to download a release. Vansign verifies its signature. On Android, confirm the update in the system dialog.</span> <a href="https://github.com/lentauhc/Vansign/releases/tag/v0.8.0" rel="noreferrer" data-ru="Файлы выпуска и контрольные суммы">Release files and checksums</a></p>
         </details>
         <details>
-          <summary data-ru="Как отправить файл или голосовое сообщение?">How do I send files and voice notes?</summary>
-          <p data-ru="Найдите друга по @логину и нажмите на конверт. Скрепка прикрепляет один файл до 25 МиБ. Микрофон записывает до пяти минут. Остановите запись, прослушайте её и нажмите отправку. Голосовое можно добавить и к посту.">Search for a friend by @username and select the envelope. Use the paperclip to attach a file up to 25 MiB. The microphone records up to five minutes. Stop, preview and send. You can also add a voice note to a post.</p>
+          <summary data-ru="Как отправить файл или записать кружок?">How do I share files and video notes?</summary>
+          <p data-ru="В диалоге нажмите на скрепку и выберите файл до 25 МиБ. Откройте «Избранное», чтобы отправить его себе. Микрофон записывает голосовое до пяти минут, а круглая кнопка рядом с ним записывает видео до минуты. После остановки можно проверить запись, удалить её или отправить.">Use the paperclip to send a file up to 25 MiB. Open Saved Messages to send it to yourself. The microphone records up to five minutes of audio. The circle next to it records a video note of up to one minute. Stop recording to preview, discard or send.</p>
+        </details>
+        <details>
+          <summary data-ru="Как настроить уведомления?">How do I manage notifications?</summary>
+          <p data-ru="На Windows крестик сворачивает приложение в трей. Для полного выхода выберите «Выйти» в меню значка. На Android разрешите уведомления и оставьте включённым фоновый режим. В настройках можно отключить сообщения о новых постах. Чтобы выключить звук и превью для одного человека, откройте меню его чата.">On Windows, closing the main window keeps Vansign in the system tray. Select Quit from the tray to exit. On Android, allow notifications and keep background messages enabled. You can turn off alerts for new posts in Settings. To silence one chat, open its menu and choose Mute.</p>
         </details>
         <details>
           <summary data-ru="Кто видит мои данные?">Who can see my content?</summary>
