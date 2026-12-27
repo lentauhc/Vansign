@@ -1,21 +1,22 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#050506">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Vansign объединяет посты, фотографии и личные сообщения. Приложение для Windows и браузера. Регистрация по почте без приглашений.">
-  <meta property="og:title" content="Vansign — лента и личные сообщения">
-  <meta property="og:description" content="Пишите посты, делитесь фотографиями и общайтесь один на один.">
+  <meta name="description" content="Share posts, voice notes and files in Vansign for Windows and the web. Sign up with your email, no invite needed.">
+  <meta property="og:title" content="Vansign — Posts and private messages">
+  <meta property="og:description" content="Share a post, record a voice note or message your friends.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://vansign.sitey.one/icon.png?v=060">
+  <meta property="og:image" content="https://vansign.sitey.one/icon.png?v=070">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Vansign — лента и личные сообщения</title>
-  <link rel="icon" href="icon.png?v=060">
-  <link rel="apple-touch-icon" href="icon.png?v=060">
+  <title>Vansign — Posts and private messages</title>
+  <link rel="icon" href="icon.png?v=070">
+  <link rel="apple-touch-icon" href="icon.png?v=070">
   <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -25,86 +26,83 @@
   </svg>
   <header class="wrap">
     <a href="./" aria-label="Vansign" class="logo"><img src="mark.png" width="39" height="39" alt="">Vansign</a>
-    <nav aria-label="Навигация">
-      <a class="help" href="#faq">Как начать</a>
-      <a class="text-link" href="https://vansign.pages.dev/" rel="noreferrer">Открыть веб-версию<svg aria-hidden="true"><use href="#arr"/></svg></a>
+    <nav aria-label="Navigation" data-label="Навигация">
+      <a class="help" href="#faq" data-ru="Как начать">Get started</a>
+      <button id="language" type="button" hidden>Русский</button>
+      <a class="text-link" href="https://vansign.pages.dev/" rel="noreferrer"><span data-ru="Открыть">Open app</span><svg aria-hidden="true"><use href="#arr"/></svg></a>
     </nav>
   </header>
   <main>
-    <section class="hero wrap" aria-label="Приложение Vansign">
+    <section class="hero wrap" aria-label="Vansign">
       <div class="copy">
         <h1>Vansign</h1>
-        <h2>Лента и личные сообщения</h2>
-        <p>Пишите посты, делитесь фотографиями и обсуждайте их с друзьями в личном чате.</p>
+        <h2 data-ru="Лента и личные сообщения">A feed and a private inbox</h2>
+        <p data-ru="Публикуйте посты, записывайте голосовые и отправляйте друзьям фото, видео и файлы.">Share a post, record a voice note, or send your friends photos, videos and files.</p>
         <div class="actions">
-          <a class="button windows" href="https://github.com/lentauhc/Vansign/releases/download/v0.6.0/Vansign.exe" rel="noreferrer"><svg aria-hidden="true"><use href="#win"/></svg>Скачать для Windows</a>
-          <a class="text-link" href="https://vansign.pages.dev/" rel="noreferrer">Открыть в браузере<svg aria-hidden="true"><use href="#arr"/></svg></a>
+          <a class="button windows" href="https://github.com/lentauhc/Vansign/releases/download/v0.7.0/Vansign.exe" rel="noreferrer"><svg aria-hidden="true"><use href="#win"/></svg><span data-ru="Скачать для Windows">Download for Windows</span></a>
+          <a class="text-link" href="https://vansign.pages.dev/" rel="noreferrer"><span data-ru="Открыть в браузере">Open in browser</span><svg aria-hidden="true"><use href="#arr"/></svg></a>
         </div>
-        <div class="download-info">Windows x64 <span>·</span> 6,8 МБ <span>·</span> <a href="https://github.com/lentauhc/Vansign/releases/tag/v0.6.0" rel="noreferrer">Версия 0.6.0</a></div>
-        <div class="note"><svg aria-hidden="true"><use href="#lock"/></svg>Регистрация по почте без приглашений</div>
+        <div class="download-info">Windows x64 <span>·</span> <span data-ru="7,3 МБ">7.3 MB</span> <span>·</span> <a href="https://github.com/lentauhc/Vansign/releases/tag/v0.7.0" rel="noreferrer" data-ru="Версия 0.7.0">Version 0.7.0</a></div>
+        <div class="note"><svg aria-hidden="true"><use href="#lock"/></svg><span data-ru="Регистрация по почте без приглашений">Sign up with email. No invite needed.</span></div>
       </div>
       <div class="art" aria-hidden="true"><img src="mark.png" alt="" width="440" height="440"></div>
     </section>
     <section class="wrap demo" aria-labelledby="peek" id="demo">
-      <h2 id="peek">Внутри Vansign</h2>
+      <h2 id="peek" data-ru="Внутри Vansign">Inside Vansign</h2>
       <fieldset>
-        <legend>Экраны приложения</legend>
+        <legend data-ru="Экраны приложения">App screens</legend>
         <input type="radio" name="screen" id="stream" checked>
         <input type="radio" name="screen" id="dialogs">
         <input type="radio" name="screen" id="themes">
         <div class="switch">
-          <label for="stream">Лента</label>
-          <label for="dialogs">Сообщения</label>
-          <label for="themes">Оформление</label>
+          <label for="stream" data-ru="Лента">Feed</label>
+          <label for="dialogs" data-ru="Сообщения">Messages</label>
+          <label for="themes" data-ru="Оформление">Appearance</label>
         </div>
         <figure class="stream">
-          <a href="feed.png" target="_blank" rel="noopener" aria-label="Увеличить снимок ленты"><img src="feed.png" width="1260" height="825" loading="lazy" alt="Лента Vansign с постом, закладками и списком тем"></a>
-          <figcaption>Следите за темами, читайте друзей и сохраняйте посты в личные закладки.</figcaption>
+          <a href="feed.png" target="_blank" rel="noopener" aria-label="View feed screenshot" data-label="Увеличить снимок ленты"><img src="feed.png" width="1260" height="825" loading="lazy" alt="Vansign feed with posts, bookmarks and trending topics" data-alt="Лента Vansign с постом, закладками и списком тем"></a>
+          <figcaption data-ru="Следите за темами, читайте друзей и сохраняйте посты в личные закладки.">Follow friends, explore topics and save posts to your private bookmarks.</figcaption>
         </figure>
         <figure class="dialogs">
-          <a href="chat.png" target="_blank" rel="noopener" aria-label="Увеличить снимок чата"><img src="chat.png" width="1260" height="825" loading="lazy" alt="Пример разговора в личных сообщениях"></a>
-          <figcaption>Перейдите к разговору из поста. Две галочки покажут, что собеседник прочитал сообщение.</figcaption>
+          <a href="chat.png" target="_blank" rel="noopener" aria-label="View a conversation" data-label="Увеличить снимок чата"><img src="chat.png" width="1260" height="825" loading="lazy" alt="An example conversation in Vansign" data-alt="Пример разговора в личных сообщениях"></a>
+          <figcaption data-ru="Отправляйте голосовые и файлы прямо в переписке. Две галочки означают, что сообщение прочитано.">Share files and voice notes in a chat. Two checkmarks mean your message has been read.</figcaption>
         </figure>
         <figure class="themes">
-          <a href="appearance.png" target="_blank" rel="noopener" aria-label="Увеличить снимок настроек оформления"><img src="appearance.png" width="1260" height="825" loading="lazy" alt="Выбор темы, оттенка и цвета акцента в настройках"></a>
-          <figcaption>Выберите VantaBlack, графит или светлый фон. Цвет акцента можно задать по HEX.</figcaption>
+          <a href="appearance.png" target="_blank" rel="noopener" aria-label="View appearance settings" data-label="Увеличить снимок настроек оформления"><img src="appearance.png" width="1260" height="825" loading="lazy" alt="Theme and accent color choices" data-alt="Выбор темы и акцентного цвета"></a>
+          <figcaption data-ru="Выберите VantaBlack, графит или светлый фон. Цвет акцента можно задать по HEX.">Choose VantaBlack, Graphite or Light and set a custom accent color.</figcaption>
         </figure>
       </fieldset>
     </section>
     <section class="wrap faq" id="faq">
-      <h2>Как начать</h2>
+      <h2 data-ru="Как начать">Get started</h2>
       <div class="questions">
         <details open>
-          <summary>Как создать аккаунт?</summary>
-          <p>Выберите «Зарегистрироваться», укажите имя и почту, придумайте логин и пароль. Нажмите «Получить код» и введите шесть цифр из письма Vansign. Код действует 10 минут. Приглашение не нужно.</p>
+          <summary data-ru="Как создать аккаунт?">How do I create an account?</summary>
+          <p data-ru="Нажмите «Продолжить на русском», затем «Зарегистрироваться». Укажите имя, логин и почту, придумайте пароль. Нажмите «Получить код» и введите шесть цифр из письма Vansign. Код действует 10 минут.">Select Sign up. Enter your name, username, email address and a password. Select Send code, then enter the six digits in the email from Vansign. The code expires in 10 minutes.</p>
         </details>
         <details>
-          <summary>Можно ли войти по почте?</summary>
-          <p>Да. Введите подтверждённую почту или логин и свой пароль. Если вы создали аккаунт до появления подтверждения почты, используйте прежний логин и пароль.</p>
+          <summary data-ru="Как войти в старый аккаунт?">How do I sign in again?</summary>
+          <p data-ru="Введите подтверждённую почту или логин и свой пароль. Если вы создавали аккаунт до появления подтверждения почты, используйте логин и пароль. Восстановление пароля пока недоступно.">Enter your verified email or username and your password. If you joined before email verification, use your username. Password recovery is not available yet.</p>
         </details>
         <details>
-          <summary>Что делать, если письмо не пришло?</summary>
-          <p>Проверьте адрес и папку «Спам». Через минуту можно запросить новый код. Вводите код из последнего письма. Для доставки писем Vansign использует EmailJS.</p>
+          <summary data-ru="Как обновить приложение для Windows?">How do I update on Windows?</summary>
+          <p><span data-ru="Закройте старую версию и скачайте EXE 0.7.0. Дальше Vansign проверяет выпуски на GitHub. Для установки нажмите «Обновить». Перед запуском приложение проверит подпись обновления. Понадобится Microsoft Edge WebView2. У EXE пока нет подписи издателя Windows.">Close the old version and download the 0.7.0 EXE. For future versions, Vansign checks GitHub and shows an Update button. It verifies the update signature before restarting. The app requires Microsoft Edge WebView2. The EXE does not yet have a Windows publisher certificate.</span> <a href="https://github.com/lentauhc/Vansign/releases/tag/v0.7.0" rel="noreferrer" data-ru="Файлы выпуска и контрольные суммы">Release files and checksums</a></p>
         </details>
         <details>
-          <summary>Как запустить на Windows?</summary>
-          <p>Скачайте Vansign 0.6.0 и откройте Vansign.exe на Windows 10 или 11 x64. После обновления войдите заново с прежним паролем. Программа работает без установки и использует Microsoft Edge WebView2. Это ранняя версия без цифровой подписи издателя. Контрольные суммы, архив с инструкцией и лицензии доступны на <a href="https://github.com/lentauhc/Vansign/releases/tag/v0.6.0" rel="noreferrer">странице выпуска</a>.</p>
+          <summary data-ru="Как отправить файл или голосовое сообщение?">How do I send files and voice notes?</summary>
+          <p data-ru="Найдите друга по @логину и нажмите на конверт. Скрепка прикрепляет один файл до 25 МиБ. Микрофон записывает до пяти минут. Остановите запись, прослушайте её и нажмите отправку. Голосовое можно добавить и к посту.">Search for a friend by @username and select the envelope. Use the paperclip to attach a file up to 25 MiB. The microphone records up to five minutes. Stop, preview and send. You can also add a voice note to a post.</p>
         </details>
         <details>
-          <summary>Как найти друга и написать ему?</summary>
-          <p>Откройте поиск, впишите @логин, выберите профиль и нажмите на конверт. Ещё можно начать диалог прямо из ленты. В настройках профиля можно разрешить личные сообщения только от людей, которых вы читаете.</p>
+          <summary data-ru="Кто видит мои данные?">Who can see my content?</summary>
+          <p data-ru="Профиль, посты, ответы и репосты видны всем участникам. Ссылки на фотографии можно пересылать. Закладки видны только вам. Доступ к переписке и её файлам в приложении есть у собеседников. Сообщения и файлы хранятся на сервере без сквозного шифрования.">All Vansign members can see profiles, posts, replies and reposts. Photo links can be shared. Bookmarks are private. Only participants can open a chat and its files in the app. Messages and files are stored on the server without end-to-end encryption.</p>
         </details>
         <details>
-          <summary>Что увидят другие участники?</summary>
-          <p>Все участники Vansign видят ваш профиль, посты, ответы и репосты. Ссылки на фотографии можно переслать. Закладки видны только вам. Личные сообщения доступны в приложении собеседникам, при этом сервер хранит текст без сквозного шифрования.</p>
-        </details>
-        <details>
-          <summary>Где открыть веб-версию?</summary>
-          <p>Программу для Windows можно скачать на этом сайте. Для входа в браузере откройте <a href="https://vansign.pages.dev/" rel="noreferrer">vansign.pages.dev</a>. Пароль вводите только там или в официальной программе для Windows. Восстановление пароля пока недоступно.</p>
+          <summary data-ru="Как сменить язык и отключить анимацию?">How do I change the language or turn off animations?</summary>
+          <p data-ru="В настройках откройте «Общие». Там можно выбрать язык, отключить анимированные аватары и обложки по отдельности, убрать звук и текст уведомлений. Изменения сохраняются на этом устройстве.">Open Settings → General. Pick English or Russian and set your preferences for animated avatars, covers, message sounds and previews. Changes are saved on this device.</p>
         </details>
       </div>
     </section>
   </main>
-  <footer class="wrap"><span>Vansign</span><a href="https://github.com/lentauhc/Vansign/releases" rel="noreferrer">Все версии</a><a href="#top">Наверх ↑</a></footer>
+  <footer class="wrap"><span>Vansign</span><a href="https://github.com/lentauhc/Vansign/releases" rel="noreferrer" data-ru="Все версии">All releases</a><a href="#top" data-ru="Наверх ↑">Back to top ↑</a></footer>
 </body>
 </html>
