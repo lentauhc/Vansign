@@ -8,6 +8,10 @@
   const explicit = url.searchParams.get('lang');
   let ru = explicit === 'ru';
   if (!explicit) try { ru = localStorage.getItem('vansign.language') === 'ru' } catch {}
+  const primary='https://vansign.pages.dev/',backup='https://vansign.netlify.app/';
+  const links=Array.from(document.querySelectorAll('a[href="https://vansign.pages.dev/"]'));
+  const alt=document.querySelector('a[href="https://vansign.netlify.app/"]');
+  let selected=primary;
   const update = () => {
     const lang = ru ? 'ru' : 'en';
     document.documentElement.lang = lang;
@@ -16,11 +20,29 @@
     button.textContent = ru ? 'English' : 'Русский';
     button.lang = ru ? 'en' : 'ru';
     button.hidden = false;
-    for (const link of document.querySelectorAll('a[href^="https://vansign.pages.dev/"]')) {
-      link.href = 'https://vansign.pages.dev/' + (ru ? '?lang=ru' : '');
-    }
+    const suffix=ru?'?lang=ru':'';
+    for (const link of links) link.href=selected+suffix;
+    if(alt)alt.href=backup+suffix;
   };
   update();
+  async function probe(origin){
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),3500);
+    try{
+      const res=await fetch(origin+'api/probe',{mode:'cors',cache:'no-store',credentials:'omit',redirect:'error',signal:controller.signal});
+      return res.status===200&&res.headers.get('x-vansign-protocol')==='vansign/1'&&(await res.arrayBuffer()).byteLength===24576;
+    }catch{return false}finally{clearTimeout(timer)}
+  }
+  if(location.origin==='https://vansign.sitey.one'){
+    let done=false;
+    const ready=(async()=>{
+      if(!await probe(primary)&&await probe(backup))selected=backup;
+      done=true;update();
+    })();
+    for(const link of links)link.addEventListener('click',async e=>{
+      if(done||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+      e.preventDefault();await ready;location.assign(link.href)
+    });
+  }
   button.addEventListener('click', () => {
     ru = !ru;
     try { localStorage.setItem('vansign.language', ru ? 'ru' : 'en') } catch {}
