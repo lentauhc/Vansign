@@ -127,3 +127,10 @@ footer a{padding:5px 0}
  .actions .button{font-size:14px;letter-spacing:-.05em;gap:5px}
  .actions .button svg{width:15px;height:15px}
 }
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:392px}
+.actions .button,.actions .text-link{width:100%;min-width:0;margin:0;justify-content:center}
+.actions .linux{background:#19191d;border:1px solid #ffffff36;color:#f8f8fa}
+.actions .linux:hover{background:#29292e;border-color:#ffffff75}
+.actions .text-link{font-size:15px;gap:5px}
+.questions code{display:block;overflow-wrap:anywhere;padding:11px 14px;background:#161619;border:1px solid #ffffff26;border-radius:10px;color:#fff;font-size:14px;user-select:all}
+@media(max-width:390px){.actions .text-link{font-size:13px;gap:3px}}
